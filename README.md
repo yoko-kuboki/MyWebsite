@@ -1,1 +1,1 @@
-A 3-page website developed for a TAFE IT course assessment
+A basic 3-page website built as part of my IT studies at TAFE Queensland to practice semantic HTML and CSS layouts.
